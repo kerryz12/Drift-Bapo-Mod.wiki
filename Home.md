@@ -1,8 +1,8 @@
-## Welcome to the Drift-Bapo-Mod wiki!
+# Welcome to the Drift-Bapo-Mod wiki!
 
 ***
 
-# **Item List:**
+### **Item List:**
 
 **Kerry's Sword** - A sword with attack speed and blocking like 1.8 combat.
 
