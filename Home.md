@@ -14,7 +14,7 @@ Marshall's Stone -
 
 Jared's Glasses - 
 
-Owen's Shield
+Owen's Shield - 
 
 Henrique 
 
