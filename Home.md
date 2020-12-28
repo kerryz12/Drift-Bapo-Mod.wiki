@@ -18,7 +18,7 @@ Henrique
 
 Eric
 
-Zach
+**Zach's Baton** - Tells you the instrument and note of a noteblock. 
 
 Camden
 
