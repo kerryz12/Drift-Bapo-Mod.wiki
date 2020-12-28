@@ -1,20 +1,20 @@
-Welcome to the Drift-Bapo-Mod wiki!
+## Welcome to the Drift-Bapo-Mod wiki!
 
 ***
 
-**Item List:**
+# **Item List:**
 
-Kerry's Sword - A sword with attack speed and blocking like 1.8 combat.
+**Kerry's Sword** - A sword with attack speed and blocking like 1.8 combat.
 
-Brian's Axe - An axe which instantly destroys trees. 
+**Brian's Axe** - An axe which instantly destroys trees. 
 
-Max's Glove - Turns everything you hit into gold. 
+**Max's Glove** - Turns everything you hit into gold. 
 
-Marshall's Stone - Transmutes lesser materials into more valuable ones. 
+**Marshall's Stone** - Transmutes lesser materials into more valuable ones. 
 
-Jared's Glasses - Glasses which give you x-ray on equip. 
+**Jared's Glasses** - Glasses which give you x-ray on equip. 
 
-Owen's Shield - A shield which acts like Captain America's shield. 
+**Owen's Shield** - A shield which acts like Captain America's shield. 
 
 Henrique 
 
