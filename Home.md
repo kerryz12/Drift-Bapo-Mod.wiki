@@ -1,6 +1,8 @@
 Welcome to the Drift-Bapo-Mod wiki!
 
-Item List:
+***
+
+**Item List:**
 
 Kerry's Sword - 
 
