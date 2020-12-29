@@ -4,7 +4,7 @@
 
 **Kerry's Sword** - A sword with attack speed and blocking like 1.8 combat.
 
-**Brian's Axe** - An axe which instantly destroys trees. 
+**Brian's Axe** - An axe which instantly cuts down trees. 
 
 **Max's Glove** - Turns everything you hit into gold. 
 
