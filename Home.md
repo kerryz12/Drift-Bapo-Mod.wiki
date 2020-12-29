@@ -16,7 +16,7 @@
 
 Henrique 
 
-Eric
+**Eric's Wand** - A wand which creates a black hole, sucking up nearby entities and blocks. 
 
 **Zach's Baton** - Tells you the instrument and note of a noteblock. 
 
