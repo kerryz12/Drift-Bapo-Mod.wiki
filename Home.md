@@ -22,7 +22,7 @@ Eric
 
 **Camden's Resume** - Makes villagers lose their job when you use it on them. 
 
-Samir
+**Enchanted Crystal Bow (Samir)** - A bow that fires arrows like Ashe from League of Legends' W.
 
 Age
 
