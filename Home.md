@@ -20,7 +20,7 @@ Eric
 
 **Zach's Baton** - Tells you the instrument and note of a noteblock. 
 
-Camden
+**Camden's Resume** - Makes villagers lose their job when you use it on them. 
 
 Samir
 
