@@ -14,7 +14,7 @@
 
 **Owen's Shield** - A shield which acts like Captain America's shield. 
 
-Henrique 
+**Henrique Pop-up House** - Instantly creates you a house. 
 
 **Eric's Wand** - A wand which creates a black hole, sucking up nearby entities and blocks. 
 
