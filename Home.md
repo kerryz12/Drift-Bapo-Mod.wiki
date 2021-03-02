@@ -24,6 +24,6 @@
 
 **Enchanted Crystal Bow (Samir)** - A bow that fires arrows like Ashe from League of Legends' W.
 
-**Age** - A portable crafting table. 
+**Age's Terminal** - A portable crafting table. 
 
 DJ
